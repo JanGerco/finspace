@@ -1,0 +1,111 @@
+{
+  "marginSummary": {
+    "accountValue": "3200997.5617570002",
+    "totalNtlPos": "4280947.2742870003",
+    "totalRawUsd": "2067792.558246",
+    "totalMarginUsed": "214047.36365"
+  },
+  "crossMarginSummary": {
+    "accountValue": "3200997.5617570002",
+    "totalNtlPos": "4280947.2742870003",
+    "totalRawUsd": "2067792.558246",
+    "totalMarginUsed": "214047.36365"
+  },
+  "crossMaintenanceMarginUsed": "42809.472662",
+  "withdrawable": "2772902.8343750001",
+  "assetPositions": [
+    {
+      "type": "oneWay",
+      "position": {
+        "coin": "BTC",
+        "szi": "0.28242",
+        "leverage": {
+          "type": "cross",
+          "value": 20
+        },
+        "entryPx": "77128.8",
+        "positionValue": "21812.7087",
+        "unrealizedPnl": "29.979936",
+        "returnOnEquity": "0.0275263364",
+        "liquidationPx": null,
+        "marginUsed": "1090.635435",
+        "maxLeverage": 50,
+        "cumFunding": {
+          "allTime": "-612985.148622",
+          "sinceOpen": "12.662554",
+          "sinceChange": "0.0"
+        }
+      }
+    },
+    {
+      "type": "oneWay",
+      "position": {
+        "coin": "ETH",
+        "szi": "18.8114",
+        "leverage": {
+          "type": "cross",
+          "value": 20
+        },
+        "entryPx": "2427.15",
+        "positionValue": "45967.53704",
+        "unrealizedPnl": "309.394504",
+        "returnOnEquity": "0.13552654",
+        "liquidationPx": null,
+        "marginUsed": "2298.376852",
+        "maxLeverage": 50,
+        "cumFunding": {
+          "allTime": "-484146.920974",
+          "sinceOpen": "28.200828",
+          "sinceChange": "0.0"
+        }
+      }
+    },
+    {
+      "type": "oneWay",
+      "position": {
+        "coin": "ATOM",
+        "szi": "-3976.51",
+        "leverage": {
+          "type": "cross",
+          "value": 20
+        },
+        "entryPx": "1.5872",
+        "positionValue": "6385.479758",
+        "unrealizedPnl": "-73.685728",
+        "returnOnEquity": "-0.2334858446",
+        "liquidationPx": "787.9533510167",
+        "marginUsed": "319.273987",
+        "maxLeverage": 50,
+        "cumFunding": {
+          "allTime": "-30002.897867",
+          "sinceOpen": "-0.406144",
+          "sinceChange": "-0.079405"
+        }
+      }
+    },
+    {
+      "type": "oneWay",
+      "position": {
+        "coin": "DYDX",
+        "szi": "-56887.7",
+        "leverage": {
+          "type": "cross",
+          "value": 20
+        },
+        "entryPx": "0.12078",
+        "positionValue": "6998.324854",
+        "unrealizedPnl": "-127.417383",
+        "returnOnEquity": "-0.3708895325",
+        "liquidationPx": "55.0895400051",
+        "marginUsed": "349.916242",
+        "maxLeverage": 50,
+        "cumFunding": {
+          "allTime": "-19735.828778",
+          "sinceOpen": "-33.552121",
+          "sinceChange": "-0.087258"
+        }
+      }
+    }
+  ],
+  "time": 1787500928195
+}

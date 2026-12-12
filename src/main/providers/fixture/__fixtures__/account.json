@@ -1,0 +1,66 @@
+{
+  "capturedAt": 1782911292000,
+  "address": "0x00000000000000000000000000000000deadbeef",
+  "state": {
+    "summary": {
+      "address": "0x00000000000000000000000000000000deadbeef",
+      "venue": "hyperliquid",
+      "accountValue": 202405.1,
+      "totalNotionalPosition": 378236.22,
+      "totalMarginUsed": 84372.45,
+      "maintenanceMarginUsed": 25311.73,
+      "withdrawable": 118032.65,
+      "ts": 1782911292000
+    },
+    "positions": [
+      {
+        "symbol": "BTC",
+        "venue": "hyperliquid",
+        "side": "long",
+        "size": 1.85,
+        "entryPrice": 77442.9,
+        "markPrice": 85039.1,
+        "notionalUsd": 157322.34,
+        "unrealizedPnl": 14052.97,
+        "returnOnEquity": 0.4466298443892287,
+        "leverage": 5,
+        "marginMode": "cross",
+        "liquidationPrice": null,
+        "marginUsed": 31464.47,
+        "maxLeverage": 40
+      },
+      {
+        "symbol": "ETH",
+        "venue": "hyperliquid",
+        "side": "long",
+        "size": 42,
+        "entryPrice": 2592.6,
+        "markPrice": 2369.14,
+        "notionalUsd": 99503.88,
+        "unrealizedPnl": -9385.32,
+        "returnOnEquity": -0.7545691685590554,
+        "leverage": 8,
+        "marginMode": "isolated",
+        "liquidationPrice": 2294.45,
+        "marginUsed": 12437.98,
+        "maxLeverage": 25
+      },
+      {
+        "symbol": "SOL",
+        "venue": "hyperliquid",
+        "side": "short",
+        "size": 1250,
+        "entryPrice": 103.82,
+        "markPrice": 97.128,
+        "notionalUsd": 121410,
+        "unrealizedPnl": 8365,
+        "returnOnEquity": 0.2066963182604396,
+        "leverage": 3,
+        "marginMode": "isolated",
+        "liquidationPrice": 135.658,
+        "marginUsed": 40470,
+        "maxLeverage": 20
+      }
+    ]
+  }
+}

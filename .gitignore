@@ -1,0 +1,10 @@
+node_modules/
+dist/
+out/
+.vite/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+*.tsbuildinfo
+.e2e-runs/
