@@ -1,0 +1,24 @@
+{
+  // Still not a REFERENCE of the root tsconfig — the harness is not part of
+  // either bundle and must not be pulled into a build. It IS typechecked:
+  // `npm run typecheck:e2e` names this project explicitly, and `npm run
+  // typecheck` runs it alongside node and web (f235d01). That was not true
+  // until 2026-08-24, and the comment that used to sit here said the opposite.
+  //
+  // `scripts/` is the arrangement this file no longer shares: it belongs to no
+  // project and nothing typechecks it.
+  //
+  // No mapping for `electron`: the harness never imports it by name (it imports
+  // `./electron-stub` directly), and pointing the specifier at the stub would
+  // make every `src/main` file in the graph typecheck against a shell that only
+  // implements the two objects a headless run needs.
+  "extends": "@electron-toolkit/tsconfig/tsconfig.node.json",
+  "include": ["**/*.ts", "../src/main/**/*", "../src/shared/**/*", "../src/preload/api-types.ts"],
+  "compilerOptions": {
+    "noEmit": true,
+    "baseUrl": "..",
+    "paths": {
+      "@shared/*": ["src/shared/*"]
+    }
+  }
+}

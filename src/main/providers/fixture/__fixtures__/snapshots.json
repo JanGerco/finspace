@@ -1,0 +1,104 @@
+{
+  "capturedAt": 1782911292000,
+  "snapshots": {
+    "BTC": {
+      "symbol": "BTC",
+      "venue": "hyperliquid",
+      "quote": {
+        "symbol": "BTC",
+        "venue": "hyperliquid",
+        "price": 85037.4,
+        "markPrice": 85039.1,
+        "oraclePrice": 85037.8,
+        "prevDayPrice": 85237.8,
+        "change24h": -200.4,
+        "changePct24h": -0.0023510695958836036,
+        "volume24hUsd": 1738988331,
+        "volume24hBase": 20449.69,
+        "ts": 1782911292000
+      },
+      "funding": {
+        "symbol": "BTC",
+        "venue": "hyperliquid",
+        "rate": 0.000011882452098031767,
+        "intervalHours": 1,
+        "annualizedRate": 0.10409028037875828,
+        "premium": -0.000004940383215745869,
+        "ts": 1782911292000
+      },
+      "openInterest": {
+        "symbol": "BTC",
+        "venue": "hyperliquid",
+        "openInterest": 25621.6,
+        "openInterestUsd": 2178793500,
+        "ts": 1782911292000
+      }
+    },
+    "ETH": {
+      "symbol": "ETH",
+      "venue": "hyperliquid",
+      "quote": {
+        "symbol": "ETH",
+        "venue": "hyperliquid",
+        "price": 2369.1,
+        "markPrice": 2369.15,
+        "oraclePrice": 2369.59,
+        "prevDayPrice": 2431.19,
+        "change24h": -62.09,
+        "changePct24h": -0.025538933608644343,
+        "volume24hUsd": 731682114,
+        "volume24hBase": 308843.91,
+        "ts": 1782911292000
+      },
+      "funding": {
+        "symbol": "ETH",
+        "venue": "hyperliquid",
+        "rate": -0.000013225740645983743,
+        "intervalHours": 1,
+        "annualizedRate": -0.1158574880588176,
+        "premium": -0.00020580592516786995,
+        "ts": 1782911292000
+      },
+      "openInterest": {
+        "symbol": "ETH",
+        "venue": "hyperliquid",
+        "openInterest": 418671.68,
+        "openInterestUsd": 991873811,
+        "ts": 1782911292000
+      }
+    },
+    "SOL": {
+      "symbol": "SOL",
+      "venue": "hyperliquid",
+      "quote": {
+        "symbol": "SOL",
+        "venue": "hyperliquid",
+        "price": 97.126,
+        "markPrice": 97.128,
+        "oraclePrice": 97.089,
+        "prevDayPrice": 95.885,
+        "change24h": 1.241,
+        "changePct24h": 0.012942587474578993,
+        "volume24hUsd": 215731599,
+        "volume24hBase": 2221151.89,
+        "ts": 1782911292000
+      },
+      "funding": {
+        "symbol": "SOL",
+        "venue": "hyperliquid",
+        "rate": 0.00006072386885140553,
+        "intervalHours": 1,
+        "annualizedRate": 0.5319410911383124,
+        "premium": 0.00038579095081124425,
+        "ts": 1782911292000
+      },
+      "openInterest": {
+        "symbol": "SOL",
+        "venue": "hyperliquid",
+        "openInterest": 6606049.52,
+        "openInterestUsd": 641617906,
+        "ts": 1782911292000
+      }
+    }
+  }
+}

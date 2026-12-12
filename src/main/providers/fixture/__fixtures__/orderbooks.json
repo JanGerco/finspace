@@ -1,0 +1,791 @@
+{
+  "capturedAt": 1782911292000,
+  "books": {
+    "BTC": {
+      "symbol": "BTC",
+      "venue": "hyperliquid",
+      "bids": [
+        {
+          "price": 85037,
+          "size": 0.793,
+          "orders": 6
+        },
+        {
+          "price": 85036,
+          "size": 0.418,
+          "orders": 22
+        },
+        {
+          "price": 85035,
+          "size": 3.785,
+          "orders": 6
+        },
+        {
+          "price": 85034,
+          "size": 3.495,
+          "orders": 22
+        },
+        {
+          "price": 85033,
+          "size": 5.523,
+          "orders": 20
+        },
+        {
+          "price": 85032,
+          "size": 1.593,
+          "orders": 2
+        },
+        {
+          "price": 85031,
+          "size": 5.916,
+          "orders": 6
+        },
+        {
+          "price": 85030,
+          "size": 0.968,
+          "orders": 15
+        },
+        {
+          "price": 85029,
+          "size": 6.945,
+          "orders": 15
+        },
+        {
+          "price": 85028,
+          "size": 0.379,
+          "orders": 10
+        },
+        {
+          "price": 85027,
+          "size": 13.784,
+          "orders": 9
+        },
+        {
+          "price": 85026,
+          "size": 7.022,
+          "orders": 24
+        },
+        {
+          "price": 85025,
+          "size": 1.679,
+          "orders": 18
+        },
+        {
+          "price": 85024,
+          "size": 7.555,
+          "orders": 11
+        },
+        {
+          "price": 85023,
+          "size": 3.199,
+          "orders": 4
+        },
+        {
+          "price": 85022,
+          "size": 2.381,
+          "orders": 5
+        },
+        {
+          "price": 85021,
+          "size": 15.178,
+          "orders": 18
+        },
+        {
+          "price": 85020,
+          "size": 14.436,
+          "orders": 13
+        },
+        {
+          "price": 85019,
+          "size": 13.07,
+          "orders": 3
+        },
+        {
+          "price": 85018,
+          "size": 14.54,
+          "orders": 16
+        },
+        {
+          "price": 85017,
+          "size": 6.241,
+          "orders": 24
+        },
+        {
+          "price": 85016,
+          "size": 1.397,
+          "orders": 18
+        },
+        {
+          "price": 85015,
+          "size": 2.528,
+          "orders": 11
+        },
+        {
+          "price": 85014,
+          "size": 4.95,
+          "orders": 11
+        },
+        {
+          "price": 85013,
+          "size": 21.056,
+          "orders": 8
+        }
+      ],
+      "asks": [
+        {
+          "price": 85038,
+          "size": 1.324,
+          "orders": 5
+        },
+        {
+          "price": 85039,
+          "size": 3.854,
+          "orders": 21
+        },
+        {
+          "price": 85040,
+          "size": 0.221,
+          "orders": 11
+        },
+        {
+          "price": 85041,
+          "size": 1.681,
+          "orders": 19
+        },
+        {
+          "price": 85042,
+          "size": 5.847,
+          "orders": 6
+        },
+        {
+          "price": 85043,
+          "size": 4.725,
+          "orders": 13
+        },
+        {
+          "price": 85044,
+          "size": 1.015,
+          "orders": 4
+        },
+        {
+          "price": 85045,
+          "size": 6.356,
+          "orders": 4
+        },
+        {
+          "price": 85046,
+          "size": 1.748,
+          "orders": 16
+        },
+        {
+          "price": 85047,
+          "size": 13.08,
+          "orders": 8
+        },
+        {
+          "price": 85048,
+          "size": 5.148,
+          "orders": 14
+        },
+        {
+          "price": 85049,
+          "size": 6.689,
+          "orders": 21
+        },
+        {
+          "price": 85050,
+          "size": 12.769,
+          "orders": 22
+        },
+        {
+          "price": 85051,
+          "size": 0.679,
+          "orders": 1
+        },
+        {
+          "price": 85052,
+          "size": 7.655,
+          "orders": 17
+        },
+        {
+          "price": 85053,
+          "size": 11.802,
+          "orders": 17
+        },
+        {
+          "price": 85054,
+          "size": 11.551,
+          "orders": 5
+        },
+        {
+          "price": 85055,
+          "size": 12.207,
+          "orders": 15
+        },
+        {
+          "price": 85056,
+          "size": 18.932,
+          "orders": 15
+        },
+        {
+          "price": 85057,
+          "size": 12.838,
+          "orders": 17
+        },
+        {
+          "price": 85058,
+          "size": 3.179,
+          "orders": 23
+        },
+        {
+          "price": 85059,
+          "size": 10.757,
+          "orders": 11
+        },
+        {
+          "price": 85060,
+          "size": 13.406,
+          "orders": 6
+        },
+        {
+          "price": 85061,
+          "size": 11.251,
+          "orders": 6
+        },
+        {
+          "price": 85062,
+          "size": 8.976,
+          "orders": 13
+        }
+      ],
+      "mid": 85037.5,
+      "spread": 1,
+      "spreadBps": 0.12,
+      "ts": 1782911292000
+    },
+    "ETH": {
+      "symbol": "ETH",
+      "venue": "hyperliquid",
+      "bids": [
+        {
+          "price": 2369.09,
+          "size": 5.016,
+          "orders": 2
+        },
+        {
+          "price": 2369.08,
+          "size": 30.72,
+          "orders": 3
+        },
+        {
+          "price": 2369.07,
+          "size": 16.035,
+          "orders": 19
+        },
+        {
+          "price": 2369.06,
+          "size": 13.924,
+          "orders": 12
+        },
+        {
+          "price": 2369.05,
+          "size": 100.048,
+          "orders": 8
+        },
+        {
+          "price": 2369.04,
+          "size": 104.771,
+          "orders": 17
+        },
+        {
+          "price": 2369.03,
+          "size": 102.707,
+          "orders": 20
+        },
+        {
+          "price": 2369.02,
+          "size": 122.161,
+          "orders": 13
+        },
+        {
+          "price": 2369.01,
+          "size": 55.524,
+          "orders": 16
+        },
+        {
+          "price": 2369,
+          "size": 13.057,
+          "orders": 20
+        },
+        {
+          "price": 2368.99,
+          "size": 24.683,
+          "orders": 14
+        },
+        {
+          "price": 2368.98,
+          "size": 50.211,
+          "orders": 15
+        },
+        {
+          "price": 2368.97,
+          "size": 221.016,
+          "orders": 8
+        },
+        {
+          "price": 2368.96,
+          "size": 164.944,
+          "orders": 11
+        },
+        {
+          "price": 2368.95,
+          "size": 51.001,
+          "orders": 14
+        },
+        {
+          "price": 2368.94,
+          "size": 196.662,
+          "orders": 17
+        },
+        {
+          "price": 2368.93,
+          "size": 285.197,
+          "orders": 5
+        },
+        {
+          "price": 2368.92,
+          "size": 50.183,
+          "orders": 14
+        },
+        {
+          "price": 2368.91,
+          "size": 210.886,
+          "orders": 7
+        },
+        {
+          "price": 2368.9,
+          "size": 218.518,
+          "orders": 13
+        },
+        {
+          "price": 2368.89,
+          "size": 220.141,
+          "orders": 21
+        },
+        {
+          "price": 2368.88,
+          "size": 303.753,
+          "orders": 8
+        },
+        {
+          "price": 2368.87,
+          "size": 33.16,
+          "orders": 1
+        },
+        {
+          "price": 2368.86,
+          "size": 148.202,
+          "orders": 22
+        },
+        {
+          "price": 2368.85,
+          "size": 179.667,
+          "orders": 22
+        }
+      ],
+      "asks": [
+        {
+          "price": 2369.1,
+          "size": 38.145,
+          "orders": 24
+        },
+        {
+          "price": 2369.11,
+          "size": 2.761,
+          "orders": 10
+        },
+        {
+          "price": 2369.12,
+          "size": 38.366,
+          "orders": 19
+        },
+        {
+          "price": 2369.13,
+          "size": 69.013,
+          "orders": 21
+        },
+        {
+          "price": 2369.14,
+          "size": 76.135,
+          "orders": 8
+        },
+        {
+          "price": 2369.15,
+          "size": 88.598,
+          "orders": 17
+        },
+        {
+          "price": 2369.16,
+          "size": 148.768,
+          "orders": 11
+        },
+        {
+          "price": 2369.17,
+          "size": 107.86,
+          "orders": 21
+        },
+        {
+          "price": 2369.18,
+          "size": 28.282,
+          "orders": 3
+        },
+        {
+          "price": 2369.19,
+          "size": 100.557,
+          "orders": 7
+        },
+        {
+          "price": 2369.2,
+          "size": 130.877,
+          "orders": 7
+        },
+        {
+          "price": 2369.21,
+          "size": 114.137,
+          "orders": 23
+        },
+        {
+          "price": 2369.22,
+          "size": 94.214,
+          "orders": 1
+        },
+        {
+          "price": 2369.23,
+          "size": 40.001,
+          "orders": 10
+        },
+        {
+          "price": 2369.24,
+          "size": 233.74,
+          "orders": 23
+        },
+        {
+          "price": 2369.25,
+          "size": 117.844,
+          "orders": 16
+        },
+        {
+          "price": 2369.26,
+          "size": 104.989,
+          "orders": 8
+        },
+        {
+          "price": 2369.27,
+          "size": 84.293,
+          "orders": 19
+        },
+        {
+          "price": 2369.28,
+          "size": 59.138,
+          "orders": 24
+        },
+        {
+          "price": 2369.29,
+          "size": 197.458,
+          "orders": 17
+        },
+        {
+          "price": 2369.3,
+          "size": 239.367,
+          "orders": 20
+        },
+        {
+          "price": 2369.31,
+          "size": 299.917,
+          "orders": 9
+        },
+        {
+          "price": 2369.32,
+          "size": 49.865,
+          "orders": 6
+        },
+        {
+          "price": 2369.33,
+          "size": 57.48,
+          "orders": 23
+        },
+        {
+          "price": 2369.34,
+          "size": 413.712,
+          "orders": 24
+        }
+      ],
+      "mid": 2369.1,
+      "spread": 0.01,
+      "spreadBps": 0.04,
+      "ts": 1782911292000
+    },
+    "SOL": {
+      "symbol": "SOL",
+      "venue": "hyperliquid",
+      "bids": [
+        {
+          "price": 97.125,
+          "size": 161.184,
+          "orders": 15
+        },
+        {
+          "price": 97.124,
+          "size": 852.972,
+          "orders": 1
+        },
+        {
+          "price": 97.123,
+          "size": 1535.69,
+          "orders": 15
+        },
+        {
+          "price": 97.122,
+          "size": 317.303,
+          "orders": 21
+        },
+        {
+          "price": 97.121,
+          "size": 1511.671,
+          "orders": 2
+        },
+        {
+          "price": 97.12,
+          "size": 1733.648,
+          "orders": 24
+        },
+        {
+          "price": 97.119,
+          "size": 1899.854,
+          "orders": 17
+        },
+        {
+          "price": 97.118,
+          "size": 2814.754,
+          "orders": 11
+        },
+        {
+          "price": 97.117,
+          "size": 326.64,
+          "orders": 24
+        },
+        {
+          "price": 97.116,
+          "size": 1539.492,
+          "orders": 11
+        },
+        {
+          "price": 97.115,
+          "size": 1955.534,
+          "orders": 23
+        },
+        {
+          "price": 97.114,
+          "size": 793.433,
+          "orders": 6
+        },
+        {
+          "price": 97.113,
+          "size": 847.46,
+          "orders": 13
+        },
+        {
+          "price": 97.112,
+          "size": 746.651,
+          "orders": 23
+        },
+        {
+          "price": 97.111,
+          "size": 6690.851,
+          "orders": 24
+        },
+        {
+          "price": 97.11,
+          "size": 2081.92,
+          "orders": 9
+        },
+        {
+          "price": 97.109,
+          "size": 3698.595,
+          "orders": 4
+        },
+        {
+          "price": 97.108,
+          "size": 15743.862,
+          "orders": 16
+        },
+        {
+          "price": 97.107,
+          "size": 6518.056,
+          "orders": 20
+        },
+        {
+          "price": 97.106,
+          "size": 8886.304,
+          "orders": 8
+        },
+        {
+          "price": 97.105,
+          "size": 7668.56,
+          "orders": 23
+        },
+        {
+          "price": 97.104,
+          "size": 5873.721,
+          "orders": 11
+        },
+        {
+          "price": 97.103,
+          "size": 8409.637,
+          "orders": 1
+        },
+        {
+          "price": 97.102,
+          "size": 7068.935,
+          "orders": 15
+        },
+        {
+          "price": 97.101,
+          "size": 8680.345,
+          "orders": 18
+        }
+      ],
+      "asks": [
+        {
+          "price": 97.126,
+          "size": 738.715,
+          "orders": 5
+        },
+        {
+          "price": 97.127,
+          "size": 511.117,
+          "orders": 18
+        },
+        {
+          "price": 97.128,
+          "size": 565.331,
+          "orders": 22
+        },
+        {
+          "price": 97.129,
+          "size": 532.975,
+          "orders": 8
+        },
+        {
+          "price": 97.13,
+          "size": 423.911,
+          "orders": 4
+        },
+        {
+          "price": 97.131,
+          "size": 1566.571,
+          "orders": 3
+        },
+        {
+          "price": 97.132,
+          "size": 2065.778,
+          "orders": 2
+        },
+        {
+          "price": 97.133,
+          "size": 2779.206,
+          "orders": 6
+        },
+        {
+          "price": 97.134,
+          "size": 491.188,
+          "orders": 9
+        },
+        {
+          "price": 97.135,
+          "size": 597.089,
+          "orders": 23
+        },
+        {
+          "price": 97.136,
+          "size": 4502.93,
+          "orders": 18
+        },
+        {
+          "price": 97.137,
+          "size": 1908.439,
+          "orders": 4
+        },
+        {
+          "price": 97.138,
+          "size": 746.888,
+          "orders": 3
+        },
+        {
+          "price": 97.139,
+          "size": 6105.92,
+          "orders": 13
+        },
+        {
+          "price": 97.14,
+          "size": 4808.47,
+          "orders": 19
+        },
+        {
+          "price": 97.141,
+          "size": 4207.894,
+          "orders": 13
+        },
+        {
+          "price": 97.142,
+          "size": 7351.424,
+          "orders": 19
+        },
+        {
+          "price": 97.143,
+          "size": 4049.395,
+          "orders": 7
+        },
+        {
+          "price": 97.144,
+          "size": 842.084,
+          "orders": 18
+        },
+        {
+          "price": 97.145,
+          "size": 7795.386,
+          "orders": 2
+        },
+        {
+          "price": 97.146,
+          "size": 1908.047,
+          "orders": 6
+        },
+        {
+          "price": 97.147,
+          "size": 5680.343,
+          "orders": 9
+        },
+        {
+          "price": 97.148,
+          "size": 551.079,
+          "orders": 23
+        },
+        {
+          "price": 97.149,
+          "size": 10364.12,
+          "orders": 11
+        },
+        {
+          "price": 97.15,
+          "size": 4597.811,
+          "orders": 22
+        }
+      ],
+      "mid": 97.126,
+      "spread": 0.001,
+      "spreadBps": 0.1,
+      "ts": 1782911292000
+    }
+  }
+}

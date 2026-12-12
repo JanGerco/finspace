@@ -1,0 +1,21 @@
+{
+  "channel": "activeAssetCtx",
+  "data": {
+    "coin": "BTC",
+    "ctx": {
+      "funding": "0.0000125",
+      "openInterest": "35937.22382",
+      "prevDayPx": "77035.0",
+      "dayNtlVlm": "2350883340.7646231651",
+      "premium": "0.0003160024",
+      "oraclePx": "77214.6",
+      "markPx": "77239.0",
+      "midPx": "77239.5",
+      "impactPxs": [
+        "77239.0",
+        "77240.0"
+      ],
+      "dayBaseVlm": "30571.36935"
+    }
+  }
+}
