@@ -15,6 +15,10 @@
 // `electron-log/main` — into a path that does not exist, with an error that
 // blames the wrong module.
 
+/// <reference types="vitest/config" />
+// The reference above is what types the `test` block: vitest no longer adds it
+// to vite's own config type just by being installed.
+
 import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
 
