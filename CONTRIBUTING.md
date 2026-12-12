@@ -102,6 +102,12 @@ lock, so a second `npm run dev` starts and exits 0 without opening a window.
 Set `FINSPACE_USERDATA` to a scratch directory to run your own instance beside
 another one.
 
+## Licence of contributions
+
+FinSpace is licensed under [Apache-2.0](LICENSE). Anything you submit for
+inclusion is licensed under the same terms (section 5 of the licence), unless
+you say otherwise up front.
+
 ## What not to add
 
 No trade execution, wallet signing, private keys, venue API keys, automated

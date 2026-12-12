@@ -6,7 +6,7 @@
   "type": "module",
   "main": "dist/main/index.js",
   "author": "JanGerco",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "scripts": {
     "dev": "install-electron && electron-vite dev",
     "dev:fixture": "install-electron && node -e \"process.env.FINSPACE_DATA='fixture';const r=require('child_process').spawnSync('electron-vite',['dev'],{stdio:'inherit',shell:true,env:process.env});process.exit(r.status??1)\"",

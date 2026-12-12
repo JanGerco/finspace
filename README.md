@@ -225,7 +225,28 @@ Trade execution, wallet signing, private keys, venue API keys, automated
 trading, backtesting, tax, portfolio accounting, on-chain analytics, indicator
 libraries, agent-written JavaScript.
 
+## Support FinSpace
+
+FinSpace is open source under the Apache-2.0 licence, and everything in it is
+available to everyone, free of charge. You bring your own Claude Code
+subscription.
+
+If FinSpace is useful to you or your team, you can support its development.
+Companies that want to fund a feature or an integration, or that need
+professional support, can get in touch through
+[GitHub Discussions](https://github.com/JanGerco/finspace/discussions).
+
+Supporting FinSpace is optional.
+
 ## License
 
-[MIT](LICENSE). The IBM Plex fonts in `resources/fonts/` are under the
+FinSpace is open source under the [Apache License, Version 2.0](LICENSE)
+(SPDX `Apache-2.0`). Copyright © 2026 JanGerco. See [NOTICE](NOTICE).
+
+You can use, change and ship it, also in commercial products, and you don't
+have to publish your changes. When you share it, changed or not, follow
+section 4 of the Apache License: include the licence and the NOTICE file, and
+mark the files you changed.
+
+The IBM Plex fonts in `resources/fonts/` keep their own licence, the
 [SIL Open Font License 1.1](resources/fonts/OFL.txt).
