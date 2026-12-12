@@ -15,6 +15,12 @@ npm run check     # typecheck + tests — the gate
 npm run build     # catches things dev will not
 ```
 
+Electron no longer downloads its binary during `npm install`. `npm run dev`,
+`npm run dev:fixture` and `npm run preview` fetch it first through
+`install-electron`, which does nothing once the right version is in place. If
+you start `electron-vite` some other way on a fresh clone, run
+`npx install-electron` once beforehand.
+
 Nothing is "done" until `npm run check` passes. Run `npm run build` too before
 calling a feature finished — the dev server is more forgiving than the
 production build.

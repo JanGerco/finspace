@@ -71,19 +71,16 @@ function createWindow(): void {
 
   // Renderer console → the same log file as main, so a renderer error in a
   // packaged build is not lost with the devtools that never opened.
-  // Electron 33 still emits the POSITIONAL form of this event; 35+ replaces it
-  // with a details object whose `level` is a string, so this listener has to
-  // change on that bump rather than merely compiling.
+  // The details form of this event: the positional (level, message, line,
+  // sourceId) arguments are deprecated since Electron 35 and removed in 47.
+  // `level` is a string here; 'debug' is what the old numeric 0 (verbose) was.
   const rendererLog = getLogger('renderer')
-  mainWindow.webContents.on(
-    'console-message',
-    (_event, level: number, message: string, line: number, sourceId: string) => {
-      const text = `${message} (${sourceId.split('/').pop() ?? ''}:${line})`
-      if (level >= 3) rendererLog.error(text)
-      else if (level === 2) rendererLog.warn(text)
-      else rendererLog.info(text)
-    },
-  )
+  mainWindow.webContents.on('console-message', ({ level, message, lineNumber, sourceId }) => {
+    const text = `${message} (${sourceId.split('/').pop() ?? ''}:${lineNumber})`
+    if (level === 'error') rendererLog.error(text)
+    else if (level === 'warning') rendererLog.warn(text)
+    else rendererLog.info(text)
+  })
 
   if (is.dev && process.env.ELECTRON_RENDERER_URL) {
     void mainWindow.loadURL(process.env.ELECTRON_RENDERER_URL)

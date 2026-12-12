@@ -1,10 +1,10 @@
-import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import { afterAll, beforeAll, beforeEach, describe, expect, it, vi, type Mock } from 'vitest'
 import { fireEvent, render, screen } from '@testing-library/react'
 import { setSymbolUniverse } from '@shared/symbol-universe'
 import type { ToolCall, ToolResult } from '@shared/workspace'
 import type { CommandContext } from '@shared/workspace/commands'
 import { workspaceWith } from '@shared/workspace/test-support'
-import { CommandPalette } from './CommandPalette'
+import { CommandPalette, type CommandPaletteProps } from './CommandPalette'
 
 const desk = workspaceWith({ type: 'chart' }, { type: 'orderbook' })
 const CHART_ID = desk.windows[0]!.id
@@ -25,14 +25,14 @@ afterAll(() => setSymbolUniverse(null))
 const OK: ToolResult = { ok: true, summary: 'done', windowIds: [] }
 const REFUSED: ToolResult = { ok: false, error: 'INVALID_CONFIG', message: 'depth must be 1-100.' }
 
-let onDispatch: ReturnType<typeof vi.fn>
-let onAgent: ReturnType<typeof vi.fn>
-let onClose: ReturnType<typeof vi.fn>
+let onDispatch: Mock<CommandPaletteProps['onDispatch']>
+let onAgent: Mock<CommandPaletteProps['onAgent']>
+let onClose: Mock<CommandPaletteProps['onClose']>
 
 beforeEach(() => {
-  onDispatch = vi.fn(() => OK)
-  onAgent = vi.fn()
-  onClose = vi.fn()
+  onDispatch = vi.fn<CommandPaletteProps['onDispatch']>(() => OK)
+  onAgent = vi.fn<CommandPaletteProps['onAgent']>()
+  onClose = vi.fn<CommandPaletteProps['onClose']>()
 })
 
 function ctx(focusedWindowId: string | null = null): CommandContext {

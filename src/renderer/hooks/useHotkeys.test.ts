@@ -1,4 +1,4 @@
-import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
+import { afterAll, beforeAll, describe, expect, it, vi, type Mock } from 'vitest'
 import { act, renderHook } from '@testing-library/react'
 import { TIMEFRAMES } from '@shared/primitives'
 import { setSymbolUniverse } from '@shared/symbol-universe'
@@ -8,7 +8,7 @@ import { boundCommands } from '@shared/workspace/commands'
 import type { CommandContext } from '@shared/workspace/commands'
 import { workspaceWith } from '@shared/workspace/test-support'
 import { chordOf, resolveHotkey, stepTimeframeCall, useHotkeys } from './useHotkeys'
-import type { KeyLike } from './useHotkeys'
+import type { HotkeyBindings, KeyLike } from './useHotkeys'
 
 const desk = workspaceWith({ type: 'chart' }, { type: 'orderbook' })
 const CHART_ID = desk.windows[0]!.id
@@ -190,13 +190,13 @@ describe('stepTimeframeCall', () => {
 /* ------------------------------------------------------------------ hook */
 
 interface Harness {
-  dispatch: ReturnType<typeof vi.fn>
-  onOpenPalette: ReturnType<typeof vi.fn>
-  onClosePalette: ReturnType<typeof vi.fn>
-  onOpenHelp: ReturnType<typeof vi.fn>
-  onCloseHelp: ReturnType<typeof vi.fn>
-  onCancelTurn: ReturnType<typeof vi.fn>
-  onFocusComposer: ReturnType<typeof vi.fn>
+  dispatch: Mock<HotkeyBindings['dispatch']>
+  onOpenPalette: Mock<HotkeyBindings['onOpenPalette']>
+  onClosePalette: Mock<HotkeyBindings['onClosePalette']>
+  onOpenHelp: Mock<HotkeyBindings['onOpenHelp']>
+  onCloseHelp: Mock<HotkeyBindings['onCloseHelp']>
+  onCancelTurn: Mock<HotkeyBindings['onCancelTurn']>
+  onFocusComposer: Mock<HotkeyBindings['onFocusComposer']>
 }
 
 function mount(
